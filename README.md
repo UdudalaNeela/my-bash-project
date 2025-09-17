@@ -4,7 +4,7 @@ This is a Bash-based CLI project that calculates **total marks, average, percent
 
 # Table of contents 
  -overview 
- -getting Started 
+   -getting Started 
    - prerequisite
    - Installation
    - usage
